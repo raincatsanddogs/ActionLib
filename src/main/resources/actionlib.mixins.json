@@ -4,8 +4,7 @@
   "package": "io.github.kituin.actionlib.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "HoverEventAccessor",
-    "HoverEventMixin"
+    "HoverEventActionMixin"
   ],
   "client": [
   ],

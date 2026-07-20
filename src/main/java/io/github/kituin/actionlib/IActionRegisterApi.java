@@ -1,7 +1,5 @@
 package io.github.kituin.actionlib;
 
-import net.minecraft.text.HoverEvent;
-
 import java.util.List;
 
 /**
@@ -15,7 +13,7 @@ public interface IActionRegisterApi {
     /**
      * registerHoverEventAction
      *
-     * @return {@link List<HoverEvent.Action>}
+     * @return hover event action variants supplied by this entrypoint
      */
-    List<HoverEvent.Action> registerHoverEventAction();
+    List<HoverEventActionVariant> registerHoverEventAction();
 }
